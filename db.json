@@ -1,0 +1,32 @@
+{
+  "appointments": [],
+  "patients": [
+    {
+      "id": "bd53",
+      "name": "Stefan",
+      "age": "19",
+      "disease": "fever",
+      "admitted": true,
+      "doctor": "smith",
+      "history": "nil"
+    },
+    {
+      "id": "c354",
+      "name": "Clara",
+      "age": "12",
+      "disease": "Cold",
+      "admitted": false,
+      "doctor": "James",
+      "history": "nil"
+    },
+    {
+      "name": "Carolin",
+      "age": "26",
+      "disease": "Fever",
+      "admitted": true,
+      "doctor": "Dr. Arjun Patel - General Physician",
+      "history": "nil",
+      "id": "e239"
+    }
+  ]
+}
